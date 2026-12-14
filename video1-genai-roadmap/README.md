@@ -44,7 +44,7 @@ About 16 weeks at roughly 10 hours a week. One free resource for every skill.
 ## 4. Portfolio: three projects that get interviews (from week 6, ongoing)
 
 1. **Docs Q&A that proves it's right**: RAG over real public documents, such as RBI circulars or your university's syllabus, with an eval score.
-2. **An agent that does a real job**: job search, ticket triage or report writing, with tools, memory, guardrails and human approval. See [`video1-job-agent`](../video1-job-agent) for a from-scratch example.
+2. **An agent that does a real job**: job search, ticket triage or report writing, with tools, memory, guardrails and human approval. See [`video2-job-agent`](../video2-job-agent) for a from-scratch example.
 3. **Make it cheaper or better**: fine-tune a small model with LoRA, or cut cost with caching and routing. Show before-and-after numbers.
 
 ### What gets a project shortlisted
