@@ -1,0 +1,708 @@
+[
+  {
+    "id": "J001",
+    "title": "GenAI Engineer",
+    "company": "Nimbus Analytics",
+    "location": "Bengaluru",
+    "remote": false,
+    "experience_years": [
+      2,
+      5
+    ],
+    "salary_lpa": [
+      18,
+      30
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "rag",
+      "langchain",
+      "vector databases",
+      "fastapi",
+      "prompt engineering"
+    ],
+    "description": "Build retrieval-augmented assistants over internal policy documents for enterprise clients. Required skills: python, llm, rag, langchain, vector databases, fastapi, prompt engineering."
+  },
+  {
+    "id": "J002",
+    "title": "AI Engineer - Agents",
+    "company": "Kestrel Labs",
+    "location": "Remote",
+    "remote": true,
+    "experience_years": [
+      3,
+      6
+    ],
+    "salary_lpa": [
+      25,
+      40
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "agents",
+      "tool calling",
+      "langgraph",
+      "evals",
+      "docker"
+    ],
+    "description": "Design multi-step agents that triage support tickets and call internal APIs safely. Required skills: python, llm, agents, tool calling, langgraph, evals, docker."
+  },
+  {
+    "id": "J003",
+    "title": "Data Scientist",
+    "company": "Orbit Retail",
+    "location": "Mumbai",
+    "remote": false,
+    "experience_years": [
+      2,
+      4
+    ],
+    "salary_lpa": [
+      14,
+      22
+    ],
+    "skills": [
+      "python",
+      "sql",
+      "pandas",
+      "scikit-learn",
+      "statistics",
+      "a/b testing"
+    ],
+    "description": "Own demand forecasting and pricing experiments for 400 stores. Required skills: python, sql, pandas, scikit-learn, statistics, a/b testing."
+  },
+  {
+    "id": "J004",
+    "title": "ML Engineer",
+    "company": "Tessera Health",
+    "location": "Hyderabad",
+    "remote": false,
+    "experience_years": [
+      3,
+      7
+    ],
+    "salary_lpa": [
+      22,
+      35
+    ],
+    "skills": [
+      "python",
+      "pytorch",
+      "mlops",
+      "docker",
+      "kubernetes",
+      "aws"
+    ],
+    "description": "Productionise imaging models with monitoring and automated retraining. Required skills: python, pytorch, mlops, docker, kubernetes, aws."
+  },
+  {
+    "id": "J005",
+    "title": "LLM Application Developer",
+    "company": "Brightpath EdTech",
+    "location": "Pune",
+    "remote": false,
+    "experience_years": [
+      1,
+      3
+    ],
+    "salary_lpa": [
+      10,
+      18
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "prompt engineering",
+      "fastapi",
+      "rag",
+      "sql"
+    ],
+    "description": "Ship a doubt-solving tutor that answers from course notes with citations. Required skills: python, llm, prompt engineering, fastapi, rag, sql."
+  },
+  {
+    "id": "J006",
+    "title": "Junior Data Analyst",
+    "company": "Saffron Foods",
+    "location": "Chennai",
+    "remote": false,
+    "experience_years": [
+      0,
+      2
+    ],
+    "salary_lpa": [
+      5,
+      8
+    ],
+    "skills": [
+      "sql",
+      "excel",
+      "power bi",
+      "python"
+    ],
+    "description": "Weekly sales dashboards and ad-hoc analysis for the category team. Required skills: sql, excel, power bi, python."
+  },
+  {
+    "id": "J007",
+    "title": "GenAI Solutions Engineer",
+    "company": "Cobalt Cloud",
+    "location": "Remote",
+    "remote": true,
+    "experience_years": [
+      2,
+      5
+    ],
+    "salary_lpa": [
+      20,
+      32
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "rag",
+      "aws",
+      "bedrock",
+      "prompt engineering",
+      "customer facing"
+    ],
+    "description": "Build proof-of-concept GenAI apps with enterprise customers on AWS. Required skills: python, llm, rag, aws, bedrock, prompt engineering, customer facing."
+  },
+  {
+    "id": "J008",
+    "title": "Senior AI Engineer",
+    "company": "Lumen Fintech",
+    "location": "Bengaluru",
+    "remote": false,
+    "experience_years": [
+      5,
+      9
+    ],
+    "salary_lpa": [
+      40,
+      60
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "agents",
+      "evals",
+      "kubernetes",
+      "system design",
+      "fine-tuning"
+    ],
+    "description": "Lead the team building an agent that reconciles payments across ledgers. Required skills: python, llm, agents, evals, kubernetes, system design, fine-tuning."
+  },
+  {
+    "id": "J009",
+    "title": "NLP Engineer",
+    "company": "Vernac AI",
+    "location": "Remote",
+    "remote": true,
+    "experience_years": [
+      2,
+      5
+    ],
+    "salary_lpa": [
+      16,
+      28
+    ],
+    "skills": [
+      "python",
+      "nlp",
+      "transformers",
+      "fine-tuning",
+      "pytorch",
+      "hugging face"
+    ],
+    "description": "Fine-tune models for 8 Indian languages and evaluate translation quality. Required skills: python, nlp, transformers, fine-tuning, pytorch, hugging face."
+  },
+  {
+    "id": "J010",
+    "title": "Data Scientist - GenAI",
+    "company": "Harbor Insurance",
+    "location": "Gurugram",
+    "remote": false,
+    "experience_years": [
+      2,
+      5
+    ],
+    "salary_lpa": [
+      18,
+      28
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "rag",
+      "pandas",
+      "evals",
+      "sql"
+    ],
+    "description": "Automate claims summarisation and measure accuracy against adjuster notes. Required skills: python, llm, rag, pandas, evals, sql."
+  },
+  {
+    "id": "J011",
+    "title": "AI Product Engineer",
+    "company": "Pixel Pantry",
+    "location": "Remote",
+    "remote": true,
+    "experience_years": [
+      1,
+      4
+    ],
+    "salary_lpa": [
+      15,
+      25
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "fastapi",
+      "react",
+      "prompt engineering",
+      "agents"
+    ],
+    "description": "Build AI features end to end, from prompt to UI, in a small product team. Required skills: python, llm, fastapi, react, prompt engineering, agents."
+  },
+  {
+    "id": "J012",
+    "title": "MLOps Engineer",
+    "company": "Granite Logistics",
+    "location": "Pune",
+    "remote": false,
+    "experience_years": [
+      3,
+      6
+    ],
+    "salary_lpa": [
+      20,
+      30
+    ],
+    "skills": [
+      "python",
+      "mlops",
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "monitoring"
+    ],
+    "description": "Run the model platform: deployment pipelines, drift alerts and cost tracking. Required skills: python, mlops, docker, kubernetes, ci/cd, monitoring."
+  },
+  {
+    "id": "J013",
+    "title": "Applied Scientist",
+    "company": "Quanta Search",
+    "location": "Bengaluru",
+    "remote": false,
+    "experience_years": [
+      3,
+      8
+    ],
+    "salary_lpa": [
+      30,
+      50
+    ],
+    "skills": [
+      "python",
+      "information retrieval",
+      "embeddings",
+      "pytorch",
+      "statistics",
+      "evals"
+    ],
+    "description": "Improve ranking and semantic search for 20 million product listings. Required skills: python, information retrieval, embeddings, pytorch, statistics, evals."
+  },
+  {
+    "id": "J014",
+    "title": "GenAI Engineer - RAG",
+    "company": "Delta Legal Tech",
+    "location": "Remote",
+    "remote": true,
+    "experience_years": [
+      2,
+      4
+    ],
+    "salary_lpa": [
+      18,
+      28
+    ],
+    "skills": [
+      "python",
+      "rag",
+      "embeddings",
+      "vector databases",
+      "evals",
+      "llm"
+    ],
+    "description": "Build citation-grounded search over court judgments with strict accuracy targets. Required skills: python, rag, embeddings, vector databases, evals, llm."
+  },
+  {
+    "id": "J015",
+    "title": "Business Analyst",
+    "company": "Marigold Bank",
+    "location": "Mumbai",
+    "remote": false,
+    "experience_years": [
+      1,
+      3
+    ],
+    "salary_lpa": [
+      8,
+      12
+    ],
+    "skills": [
+      "sql",
+      "excel",
+      "stakeholder management",
+      "power bi"
+    ],
+    "description": "Translate business questions into reports for the retail lending team. Required skills: sql, excel, stakeholder management, power bi."
+  },
+  {
+    "id": "J016",
+    "title": "Conversational AI Engineer",
+    "company": "Echo Telecom",
+    "location": "Noida",
+    "remote": false,
+    "experience_years": [
+      2,
+      5
+    ],
+    "salary_lpa": [
+      15,
+      24
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "dialogue systems",
+      "prompt engineering",
+      "fastapi",
+      "speech"
+    ],
+    "description": "Build a voice and chat assistant handling 1 lakh customer queries a day. Required skills: python, llm, dialogue systems, prompt engineering, fastapi, speech."
+  },
+  {
+    "id": "J017",
+    "title": "AI Engineer - Platform",
+    "company": "Fernwood SaaS",
+    "location": "Remote",
+    "remote": true,
+    "experience_years": [
+      3,
+      6
+    ],
+    "salary_lpa": [
+      26,
+      38
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "fastapi",
+      "docker",
+      "observability",
+      "cost optimisation"
+    ],
+    "description": "Own the internal LLM gateway: routing, caching, rate limits and spend dashboards. Required skills: python, llm, fastapi, docker, observability, cost optimisation."
+  },
+  {
+    "id": "J018",
+    "title": "Data Engineer",
+    "company": "Atlas Mobility",
+    "location": "Hyderabad",
+    "remote": false,
+    "experience_years": [
+      2,
+      5
+    ],
+    "salary_lpa": [
+      15,
+      25
+    ],
+    "skills": [
+      "python",
+      "sql",
+      "spark",
+      "airflow",
+      "aws"
+    ],
+    "description": "Build batch and streaming pipelines for ride and pricing data. Required skills: python, sql, spark, airflow, aws."
+  },
+  {
+    "id": "J019",
+    "title": "Research Engineer - LLMs",
+    "company": "Polaris AI",
+    "location": "Bengaluru",
+    "remote": false,
+    "experience_years": [
+      2,
+      6
+    ],
+    "salary_lpa": [
+      28,
+      45
+    ],
+    "skills": [
+      "python",
+      "pytorch",
+      "fine-tuning",
+      "distributed training",
+      "evals"
+    ],
+    "description": "Run fine-tuning and evaluation experiments on open-weight models. Required skills: python, pytorch, fine-tuning, distributed training, evals."
+  },
+  {
+    "id": "J020",
+    "title": "GenAI Intern",
+    "company": "Sprout Ventures",
+    "location": "Remote",
+    "remote": true,
+    "experience_years": [
+      0,
+      1
+    ],
+    "salary_lpa": [
+      4,
+      6
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "prompt engineering"
+    ],
+    "description": "Six-month internship prototyping LLM tools for portfolio companies. Required skills: python, llm, prompt engineering."
+  },
+  {
+    "id": "J021",
+    "title": "Decision Scientist",
+    "company": "Mango Payments",
+    "location": "Bengaluru",
+    "remote": false,
+    "experience_years": [
+      2,
+      4
+    ],
+    "salary_lpa": [
+      16,
+      24
+    ],
+    "skills": [
+      "python",
+      "sql",
+      "statistics",
+      "causal inference",
+      "a/b testing"
+    ],
+    "description": "Measure the impact of product changes on merchant retention. Required skills: python, sql, statistics, causal inference, a/b testing."
+  },
+  {
+    "id": "J022",
+    "title": "AI Engineer",
+    "company": "Indigo Health Tech",
+    "location": "Chennai",
+    "remote": false,
+    "experience_years": [
+      2,
+      4
+    ],
+    "salary_lpa": [
+      16,
+      26
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "rag",
+      "fastapi",
+      "docker",
+      "evals"
+    ],
+    "description": "Build a clinician-facing assistant that answers from hospital protocols. Required skills: python, llm, rag, fastapi, docker, evals."
+  },
+  {
+    "id": "J023",
+    "title": "Computer Vision Engineer",
+    "company": "Shutter Robotics",
+    "location": "Pune",
+    "remote": false,
+    "experience_years": [
+      2,
+      5
+    ],
+    "salary_lpa": [
+      15,
+      25
+    ],
+    "skills": [
+      "python",
+      "opencv",
+      "pytorch",
+      "edge deployment"
+    ],
+    "description": "Ship detection models to warehouse robots running on edge devices. Required skills: python, opencv, pytorch, edge deployment."
+  },
+  {
+    "id": "J024",
+    "title": "LLM Evaluation Engineer",
+    "company": "Veritas AI",
+    "location": "Remote",
+    "remote": true,
+    "experience_years": [
+      2,
+      5
+    ],
+    "salary_lpa": [
+      20,
+      30
+    ],
+    "skills": [
+      "python",
+      "evals",
+      "llm",
+      "statistics",
+      "prompt engineering",
+      "data labeling"
+    ],
+    "description": "Design evaluation suites and red-team tests for production LLM features. Required skills: python, evals, llm, statistics, prompt engineering, data labeling."
+  },
+  {
+    "id": "J025",
+    "title": "Analytics Engineer",
+    "company": "Coral Commerce",
+    "location": "Gurugram",
+    "remote": false,
+    "experience_years": [
+      2,
+      4
+    ],
+    "salary_lpa": [
+      12,
+      20
+    ],
+    "skills": [
+      "sql",
+      "dbt",
+      "python",
+      "data modeling"
+    ],
+    "description": "Model clean, tested tables for the analytics and ML teams. Required skills: sql, dbt, python, data modeling."
+  },
+  {
+    "id": "J026",
+    "title": "GenAI Developer",
+    "company": "Banyan Consulting",
+    "location": "Hyderabad",
+    "remote": false,
+    "experience_years": [
+      1,
+      3
+    ],
+    "salary_lpa": [
+      10,
+      16
+    ],
+    "skills": [
+      "python",
+      "llm",
+      "langchain",
+      "rag",
+      "prompt engineering",
+      "sql"
+    ],
+    "description": "Deliver client chatbots and document Q&A projects in fixed-scope sprints. Required skills: python, llm, langchain, rag, prompt engineering, sql."
+  },
+  {
+    "id": "J027",
+    "title": "Staff ML Engineer",
+    "company": "Zenith Streaming",
+    "location": "Remote",
+    "remote": true,
+    "experience_years": [
+      7,
+      12
+    ],
+    "salary_lpa": [
+      60,
+      90
+    ],
+    "skills": [
+      "python",
+      "recommendation systems",
+      "system design",
+      "spark",
+      "leadership"
+    ],
+    "description": "Set technical direction for personalisation across 50 million users. Required skills: python, recommendation systems, system design, spark, leadership."
+  },
+  {
+    "id": "J028",
+    "title": "AI Agent Developer",
+    "company": "Relay Ops",
+    "location": "Bengaluru",
+    "remote": false,
+    "experience_years": [
+      2,
+      5
+    ],
+    "salary_lpa": [
+      20,
+      32
+    ],
+    "skills": [
+      "python",
+      "agents",
+      "tool calling",
+      "langgraph",
+      "mcp",
+      "evals"
+    ],
+    "description": "Build agents that automate IT operations runbooks with human approval steps. Required skills: python, agents, tool calling, langgraph, mcp, evals."
+  },
+  {
+    "id": "J029",
+    "title": "Data Scientist - NLP",
+    "company": "Lotus Media",
+    "location": "Mumbai",
+    "remote": false,
+    "experience_years": [
+      1,
+      4
+    ],
+    "salary_lpa": [
+      12,
+      20
+    ],
+    "skills": [
+      "python",
+      "nlp",
+      "transformers",
+      "pandas",
+      "sql"
+    ],
+    "description": "Classify and summarise news content for editors in real time. Required skills: python, nlp, transformers, pandas, sql."
+  },
+  {
+    "id": "J030",
+    "title": "Prompt Engineer",
+    "company": "Quill Content",
+    "location": "Remote",
+    "remote": true,
+    "experience_years": [
+      1,
+      3
+    ],
+    "salary_lpa": [
+      8,
+      14
+    ],
+    "skills": [
+      "prompt engineering",
+      "llm",
+      "writing",
+      "evals"
+    ],
+    "description": "Design and test prompts for marketing content generation at scale. Required skills: prompt engineering, llm, writing, evals."
+  }
+]
