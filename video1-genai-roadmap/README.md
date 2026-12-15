@@ -1,6 +1,6 @@
 # GenAI Engineer Roadmap 2027
 
-Companion to the video **GenAI Engineer Roadmap 2027**: what to learn, in what order, and the three portfolio projects that get you shortlisted.
+Companion to the video **[GenAI Engineer Roadmap 2027](https://youtu.be/IOfdgXe9WHM)**: what to learn, in what order, and the three portfolio projects that get you shortlisted.
 
 📄 **[Download the one-page roadmap (PDF)](GenAI-Engineer-Roadmap-2027.pdf)**
 

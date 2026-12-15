@@ -2,7 +2,7 @@
 
 A tool-using AI agent in plain Python with no framework: Claude + 5 tools + one loop. It reads a resume, searches 30 job postings, scores each one, remembers your preferences, and saves a ranked shortlist.
 
-Companion code for the video **"Build an AI Agent from Scratch in Python (No LangChain)"**.
+Companion code for the video **[Build an AI Agent in 150 Lines of Python: No Framework](https://youtu.be/G-XcA-YgfXQ)**.
 
 ## Files
 
